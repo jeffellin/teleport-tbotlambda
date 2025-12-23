@@ -1,0 +1,10 @@
+# No external dependencies required
+# This Lambda function uses only Python standard library modules:
+# - subprocess (run tbot binary)
+# - os (environment variables, file operations)
+# - ssl (TLS context for client certificates)
+# - urllib.request (HTTP requests)
+# - json (JSON parsing)
+# - shutil (directory cleanup)
+#
+# Python 3.13 runtime
